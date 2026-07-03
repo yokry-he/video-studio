@@ -1,0 +1,13 @@
+{
+  "name": "hyperframes-video-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "dev:once": "node server.mjs",
+    "build:cool": "npm --prefix cool-src run build",
+    "check:cool": "npm --prefix cool-src run check",
+    "check": "npm run check:cool && node --check server.mjs && node --check public/app.js && node --check lib/modelProviders.mjs && node --check lib/hyperframesCompiler.mjs && node --check lib/audioGenerator.mjs && node --check lib/modelTester.mjs && node --check lib/videoGenerator.mjs && node --check lib/jobStore.mjs && node --test test/*.test.mjs"
+  }
+}
